@@ -151,9 +151,9 @@ __Week 14:__
   
 __Week 15:__
 
-  - __Mon Nov 30__: L4.3  Creating and Managing Citations with RMarkdown, __Exam 3 attempt 2__  \
+  - __Mon Nov 30__: Work on Final Projects (no video), __Exam 3 attempt 2__  \
   $\color{red}{\textsf{None}}$ | $\color{blue}{\textsf{Assignment 4.2}}$ | 2.2.1, 2.2.4, 3.7.2\  __Project 3 due__
-  - __Wed Dec 2__: Work on Final Projects (no video) \
+  - __Wed Dec 2__: L4.3  Creating and Managing Citations with RMarkdown, Work on Final Projects \
   $\color{red}{\textsf{None}}$ | $\color{blue}{\textsf{None}}$ | all
   - __Fri Dec 4__: Work on Final Projects (no video), __Exam 3 final attempt__  \
   $\color{red}{\textsf{None}}$ | $\color{blue}{\textsf{None}}$ | all 

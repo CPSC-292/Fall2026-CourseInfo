@@ -1,5 +1,5 @@
 ---
-title: "Lecture 4.2 Notebook"
+title: "Lecture 4.3 Notebook"
 author: "Lindsay Waldrop"
 date: "11/30/2026"
 output:
@@ -62,3 +62,5 @@ Give it a try here: add `csl: jeb.csl` to the header of this file and then knit 
 
 
 ## References
+
+
